@@ -1,0 +1,15 @@
+[Unit]
+Description=Claude Discord Bot
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+WorkingDirectory=/home/YOUR_USERNAME/claude-discord-bot
+Environment="PATH=/home/YOUR_USERNAME/claude-discord-bot/venv/bin"
+ExecStart=/home/YOUR_USERNAME/claude-discord-bot/venv/bin/python /home/YOUR_USERNAME/claude-discord-bot/discord_bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
